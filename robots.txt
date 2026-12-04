@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://goldingeventi.it/sitemap.xml

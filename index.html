@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B1726">
+
+<title>Golding Eventi — Villa con piscina per matrimoni e ricevimenti | Sant'Antimo (NA)</title>
+<meta name="description" content="Golding Eventi: villa per ricevimenti con piscina scenografica a Sant'Antimo, al confine con Aversa. Matrimoni, comunioni, battesimi, 18esimi e feste a bordo piscina. Richiedi un preventivo.">
+<link rel="canonical" href="https://goldingeventi.it/">
+
+<!-- Open Graph / WhatsApp / Instagram share -->
+<meta property="og:type" content="business.business">
+<meta property="og:site_name" content="Golding Eventi">
+<meta property="og:title" content="Golding Eventi — La magia del bordo piscina">
+<meta property="og:description" content="Villa per ricevimenti con piscina scenografica a Sant'Antimo (NA). Matrimoni, comunioni, battesimi, 18esimi e grandi feste serali.">
+<meta property="og:image" content="https://goldingeventi.it/assets/img/og-golding.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/favicon.svg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ======================= HEADER / NAV ======================= -->
+<header class="site-header" id="top">
+  <a class="brand" href="#top" aria-label="Golding Eventi — home">
+    <span class="brand-mono" aria-hidden="true">G</span>
+    <span class="brand-text">
+      <span class="brand-name">GOLDING</span>
+      <span class="brand-sub">Ville &amp; Ricevimenti</span>
+    </span>
+  </a>
+
+  <nav class="nav" aria-label="Navigazione principale">
+    <a href="#eventi">Eventi</a>
+    <a href="#piscina">La piscina</a>
+    <a href="#banqueting">Banqueting</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contatti">Contatti</a>
+    <a href="#preventivo" class="nav-cta">Preventivo</a>
+  </nav>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="hero" aria-label="Golding Eventi">
+  <video class="hero-video" autoplay muted loop playsinline
+         poster="assets/img/hero-poster.webp" preload="metadata">
+    <source src="assets/media/hero-piscina.mp4" type="video/mp4">
+  </video>
+  <div class="hero-scrim"></div>
+
+  <div class="hero-inner">
+    <p class="hero-kicker" id="heroGroup">Gruppo Crispino</p>
+    <h1 class="hero-title">Golding<span class="hero-amp"> Eventi</span></h1>
+    <p class="hero-hook" id="heroHook">La magia del bordo piscina, sotto le luci della sera.</p>
+    <p class="hero-place" id="heroPlace">Villa con piscina per ricevimenti · Sant'Antimo (NA)</p>
+
+    <div class="hero-cta">
+      <a class="btn btn-gold" id="heroPreventivo" href="#preventivo">Richiedi preventivo</a>
+      <a class="btn btn-ghost" id="heroCall" href="#">Chiama ora</a>
+    </div>
+
+    <p class="hero-status"><span class="dot" id="statusDot"></span><span id="statusText">—</span></p>
+  </div>
+
+  <a class="hero-scroll" href="#eventi" aria-label="Scorri">&#8595;</a>
+</section>
+
+<!-- ======================= EVENTI ======================= -->
+<section class="section" id="eventi">
+  <div class="section-head">
+    <p class="eyebrow">Ogni occasione, indimenticabile</p>
+    <h2>Gli eventi che ospitiamo</h2>
+    <p class="section-lead">Dalla cerimonia più romantica alla festa più scenografica: una cornice unica, al confine tra Sant'Antimo e Aversa.</p>
+  </div>
+  <div class="events-grid" id="eventsGrid"><!-- JS --></div>
+</section>
+
+<!-- ======================= MAGIA BORDO PISCINA ======================= -->
+<section class="section section-dark" id="piscina">
+  <div class="pool-wrap">
+    <div class="pool-copy">
+      <p class="eyebrow gold">Il cuore della villa</p>
+      <h2>La magia del bordo piscina</h2>
+      <p>Quando cala la sera, la piscina diventa protagonista: il taglio torta sull'acqua, gli spettacoli di luce, la pergola che si accende di mille punti dorati. È qui che i vostri ospiti ricorderanno la serata.</p>
+      <ul class="pool-points" id="poolPoints"><!-- JS --></ul>
+    </div>
+    <div class="pool-media">
+      <img src="assets/img/tramonto-piscina.webp" width="425" height="424" loading="lazy" decoding="async"
+           alt="Ricevimento a bordo piscina al tramonto alla villa Golding">
+      <img src="assets/img/festa-piscina.webp" width="425" height="425" loading="lazy" decoding="async"
+           alt="Festa serale con giochi di luce sulla piscina">
+    </div>
+  </div>
+</section>
+
+<!-- ======================= BANQUETING ======================= -->
+<section class="section" id="banqueting">
+  <div class="section-head">
+    <p class="eyebrow">Proposta gastronomica</p>
+    <h2>Banqueting &amp; cucina interna</h2>
+    <p class="section-lead" id="banquetingIntro"><!-- JS --></p>
+  </div>
+  <div class="menu-grid" id="menuGrid"><!-- JS --></div>
+  <p class="menu-note">I menù sono personalizzati per tipologia di evento e numero di invitati: il prezzo è su <a href="#preventivo">preventivo dedicato</a>.</p>
+</section>
+
+<!-- ======================= GALLERY ======================= -->
+<section class="section section-soft" id="gallery">
+  <div class="section-head">
+    <p class="eyebrow">Gli spazi</p>
+    <h2>La villa in immagini</h2>
+  </div>
+  <div class="gallery" id="galleryGrid"><!-- JS --></div>
+</section>
+
+<!-- ======================= ABOUT ======================= -->
+<section class="section section-dark" id="about">
+  <div class="about-wrap">
+    <p class="brand-mono big" aria-hidden="true">G</p>
+    <p class="eyebrow gold">Chi siamo</p>
+    <h2>Trent'anni di feste da ricordare</h2>
+    <p>Golding nasce dall'esperienza del <strong>Gruppo Crispino</strong>, da quasi trent'anni protagonista del ricevimento di lusso in Campania. Una villa pensata per stupire: ampi spazi esterni, una piscina scenografica e un servizio che cura ogni dettaglio, dalla prima visita al taglio torta.</p>
+    <p>Qui non si affitta una sala: si costruisce insieme a voi la serata che immaginate, con il nostro banqueting interno e allestimenti su misura.</p>
+  </div>
+</section>
+
+<!-- ======================= PREVENTIVO ======================= -->
+<section class="section" id="preventivo">
+  <div class="section-head">
+    <p class="eyebrow">Parliamone</p>
+    <h2>Richiedi il tuo preventivo</h2>
+    <p class="section-lead">Raccontaci il tuo evento: ti ricontattiamo con una proposta su misura. Invii la richiesta comodamente su WhatsApp.</p>
+  </div>
+
+  <form class="quote-form" id="quoteForm" novalidate>
+    <div class="field">
+      <label for="qf-nome">Nome e cognome *</label>
+      <input type="text" id="qf-nome" name="nome" autocomplete="name" required>
+      <small class="err" data-for="qf-nome"></small>
+    </div>
+
+    <div class="field">
+      <label for="qf-tipo">Tipo di evento *</label>
+      <select id="qf-tipo" name="tipo" required>
+        <option value="" selected disabled>Seleziona…</option>
+        <!-- JS options -->
+      </select>
+      <small class="err" data-for="qf-tipo"></small>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="qf-invitati">Numero di invitati *</label>
+        <input type="number" id="qf-invitati" name="invitati" min="10" max="500" inputmode="numeric" required>
+        <small class="err" data-for="qf-invitati"></small>
+      </div>
+      <div class="field">
+        <label for="qf-data">Data dell'evento *</label>
+        <input type="date" id="qf-data" name="data" required>
+        <small class="err" data-for="qf-data"></small>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="qf-tel">Il tuo telefono *</label>
+      <input type="tel" id="qf-tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="es. 333 123 4567" required>
+      <small class="err" data-for="qf-tel"></small>
+    </div>
+
+    <div class="field">
+      <label for="qf-note">Note (facoltativo)</label>
+      <textarea id="qf-note" name="note" rows="3" placeholder="Orario, cerimonia religiosa/civile, richieste particolari…"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-gold btn-block">Invia richiesta su WhatsApp</button>
+    <p class="form-confirm" id="formConfirm" hidden></p>
+  </form>
+</section>
+
+<!-- ======================= CONTATTI ======================= -->
+<section class="section section-soft" id="contatti">
+  <div class="section-head">
+    <p class="eyebrow">Dove siamo</p>
+    <h2>Vieni a visitare la villa</h2>
+  </div>
+
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <div class="contact-row">
+        <span class="ci-label">Indirizzo</span>
+        <span id="ciAddress">—</span>
+      </div>
+      <div class="contact-row">
+        <span class="ci-label">Telefono</span>
+        <a id="ciPhone" href="#">—</a>
+      </div>
+      <div class="contact-row">
+        <span class="ci-label">WhatsApp</span>
+        <a id="ciWhatsapp" href="#" target="_blank" rel="noopener">Scrivici in chat</a>
+      </div>
+      <div class="contact-row">
+        <span class="ci-label">Email</span>
+        <a id="ciEmail" href="#">—</a>
+      </div>
+      <div class="contact-row">
+        <span class="ci-label">Orari</span>
+        <span id="ciHours">—</span>
+      </div>
+      <div class="contact-social" id="contactSocial"><!-- JS --></div>
+    </div>
+
+    <div class="contact-map">
+      <iframe id="mapFrame" title="Mappa Golding Eventi" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              width="100%" height="100%" style="border:0"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <span class="brand-mono" aria-hidden="true">G</span>
+    <p class="footer-name">GOLDING EVENTI</p>
+    <p class="footer-tag">Ville &amp; Ricevimenti · <span id="footGroup">Gruppo Crispino</span></p>
+  </div>
+
+  <div class="footer-links">
+    <a href="#eventi">Eventi</a>
+    <a href="#banqueting">Banqueting</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#preventivo">Preventivo</a>
+    <a href="#contatti">Contatti</a>
+  </div>
+
+  <p class="footer-legal" id="footerAddr">—</p>
+
+  <!-- Credito studio (standard factory) -->
+  <div class="credit">
+    <span>Sito realizzato da</span>
+    <a href="https://instagram.com/scintilla.digital.web" target="_blank" rel="noopener" class="credit-brand">SCINTILLA.DIGITAL.WEB</a>
+    <span class="credit-icons">
+      <a href="https://instagram.com/scintilla.digital.web" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+      <a href="https://wa.me/393762474257" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+      <a href="mailto:scintillaanselmo0@gmail.com" aria-label="Email">Email</a>
+    </span>
+  </div>
+</footer>
+
+<!-- ======================= STICKY BAR (mobile) ======================= -->
+<div class="sticky-bar" id="stickyBar">
+  <a class="sb-btn" id="sbCall" href="#">
+    <span class="sb-ico" aria-hidden="true">&#9742;</span>
+    <span>Chiama</span>
+  </a>
+  <a class="sb-btn sb-wa" id="sbWhatsapp" href="#" target="_blank" rel="noopener">
+    <span class="sb-ico" aria-hidden="true">&#128172;</span>
+    <span>WhatsApp</span>
+  </a>
+  <a class="sb-btn sb-primary" href="#preventivo">
+    <span class="sb-ico" aria-hidden="true">&#10022;</span>
+    <span>Preventivo</span>
+  </a>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
