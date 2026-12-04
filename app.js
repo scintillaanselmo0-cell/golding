@@ -24,24 +24,37 @@
   $("#heroPlace").textContent = "Villa con piscina per ricevimenti · " + D.contact.city + " (" + D.contact.province + ")";
   $("#heroCall").href = telHref();
 
-  /* ---------- EVENTI ---------- */
+  /* ---------- ICONE (SVG a tratto, coerenti) ---------- */
+  var S = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">';
+  var ICONS = {
+    pool: S + '<path d="M3 14.5c1.6 0 1.6-1.2 3.2-1.2s1.6 1.2 3.3 1.2 1.6-1.2 3.2-1.2 1.6 1.2 3.3 1.2 1.6-1.2 2-1.2"/><path d="M3 18.5c1.6 0 1.6-1.2 3.2-1.2s1.6 1.2 3.3 1.2 1.6-1.2 3.2-1.2 1.6 1.2 3.3 1.2 1.6-1.2 2-1.2"/><path d="M8 11V5.2A1.7 1.7 0 0 1 11.3 5M14.5 11V5.2A1.7 1.7 0 0 1 17.8 5"/></svg>',
+    lights: S + '<path d="M3 5c4 3 14 3 18 0"/><path d="M6.2 6.1 6 9M10.2 7 10 10M14 7l-.2 3M18 6.1 17.8 9"/><circle cx="6" cy="10.4" r="1.2"/><circle cx="10" cy="11.3" r="1.2"/><circle cx="14" cy="11.3" r="1.2"/><circle cx="18" cy="10.4" r="1.2"/></svg>',
+    night: S + '<path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/><path d="M16.5 4.5l.5 1.3 1.3.5-1.3.5-.5 1.3-.5-1.3L14.7 6l1.3-.5Z"/></svg>',
+    chef: S + '<path d="M4 18.5h16"/><path d="M5 15.5a7 7 0 0 1 14 0Z"/><path d="M12 8.5V6.3"/><circle cx="12" cy="5" r="1.1"/></svg>',
+  };
+  function svgIco(name) { var w = el("span", "ico-svg"); w.innerHTML = ICONS[name] || ICONS.pool; return w; }
+
+  /* ---------- EVENTI (lista editoriale) ---------- */
   (function () {
     var g = $("#eventsGrid");
-    D.eventTypes.forEach(function (ev) {
+    D.eventTypes.forEach(function (ev, i) {
       var c = el("article", "event-card reveal");
-      c.appendChild(el("h3", null, ev.label));
-      c.appendChild(el("p", null, ev.desc));
+      c.appendChild(el("span", "ev-num", ("0" + (i + 1)).slice(-2)));
+      var body = el("div", "ev-body");
+      body.appendChild(el("h3", null, ev.label));
+      body.appendChild(el("p", null, ev.desc));
+      c.appendChild(body);
       g.appendChild(c);
     });
   })();
 
   /* ---------- PISCINA (spaces) ---------- */
   (function () {
-    var ico = { pool: "&#9826;", lights: "&#10022;", night: "&#9790;", chef: "&#9741;" };
     var ul = $("#poolPoints");
     D.spaces.forEach(function (s) {
       var li = el("li", "reveal");
-      li.appendChild(el("span", "pp-ico", ico[s.icon] || "&#9826;"));
+      var ic = el("span", "pp-ico"); ic.appendChild(svgIco(s.icon));
+      li.appendChild(ic);
       var box = el("div");
       box.appendChild(el("strong", null, s.title));
       box.appendChild(el("span", "t", s.text));
